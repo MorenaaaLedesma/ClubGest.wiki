@@ -37,3 +37,6 @@ ClubGest es una aplicación diseñada para facilitar la gestión de socios en cl
 ***
 # Licencia
 Este proyecto está licenciado bajo la MIT License.
+***
+# Requerimientos
+https://docs.google.com/document/d/1CQUze4zf93uxWHVgQ6sbYjXykjTyNd0zEoIJ6-h6ZL0/edit?usp=sharing
