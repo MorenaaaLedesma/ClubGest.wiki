@@ -1,21 +1,4 @@
 # ClubGest - Gestión de Socios para Clubes Barriales
-### Índice
-### *  [Introducción](https://github.com/MorenaaaLedesma/ClubGest/wiki/_new#introducci%C3%B3n)
+ClubGest se presenta como una solución práctica y accesible para abordar esta necesidad. A través de una aplicación móvil, buscamos facilitar el registro ordenado y actualizado de los socios, mejorar la trazabilidad de la información y ofrecer una herramienta útil para quienes están a cargo del club. Además, proponemos una plataforma amigable y adaptable a diferentes tipos de clubes barriales, fomentando la inclusión digital y el fortalecimiento del tejido comunitario.
 
-### *  [Objetivos del Proyecto](https://github.com/MorenaaaLedesma/ClubGest/wiki/_new#objetivos-del-proyecto)
-
-### *  [Tecnologías Utilizadas](https://github.com/MorenaaaLedesma/ClubGest/wiki/_new#tecnolog%C3%ADas-utilizadas)
-
-### *  [Arquitectura del Sistema](https://github.com/MorenaaaLedesma/ClubGest/wiki/_new#arquitectura-del-sistema)
-
-### *  [Instalación y Configuración](https://github.com/MorenaaaLedesma/ClubGest/wiki/_new#instalaci%C3%B3n-y-configuraci%C3%B3n)
-
-### *  [Guías de Uso](https://github.com/MorenaaaLedesma/ClubGest/wiki/_new#gu%C3%ADas-de-uso)
-
-### *  [Estructura del Repositorio](https://github.com/MorenaaaLedesma/ClubGest/wiki/_new#estructura-del-repositorio)
-
-### *  [Equipo de Desarrollo](https://github.com/MorenaaaLedesma/ClubGest/wiki/_new#equipo-de-desarrollo)
-
-### *  [Contribuciones](https://github.com/MorenaaaLedesma/ClubGest/wiki/_new#contribuciones)
-
-### *  [Licencia](https://github.com/MorenaaaLedesma/ClubGest/wiki/_new#licencia)
+Este proyecto también nos brinda la oportunidad como estudiantes, de aplicar nuestros conocimientos en programación, diseño de interfaces, bases de datos y metodologías de desarrollo de software orientadas a resolver problemas reales.
