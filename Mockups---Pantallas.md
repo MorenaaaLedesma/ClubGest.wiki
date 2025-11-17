@@ -1,0 +1,4 @@
+- Pantalla de inicio : <img width="1909" height="902" alt="inicio" src="https://github.com/user-attachments/assets/8a186b62-4a31-4f18-9f31-9ac811744411" />
+- Formulario de registro:<img width="1880" height="897" alt="Screenshot 2025-11-17 011041" src="https://github.com/user-attachments/assets/041bbe99-ee92-4f97-94d0-b16806019bb7" />
+ - CRUD de socios: <img width="1894" height="904" alt="Screenshot 2025-11-17 011345" src="https://github.com/user-attachments/assets/c45941a0-97b5-4b1a-a7da-e9347a907db1" />
+- Dashboard o panel de control 
